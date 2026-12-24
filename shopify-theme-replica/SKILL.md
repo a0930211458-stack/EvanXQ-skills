@@ -25,6 +25,8 @@ description: Rebuild a reference storefront homepage or product page as editable
 
 ## 工作方式
 
+- 后台编辑界面与前台文案分开选择语言。区块名称、设置 label/info/header、预设、Metafield/Metaobject 定义及字段显示名沿用用户明确偏好；未指定时沿用当前对话语言。参考站或目标市场使用英文，不代表后台编辑项也应使用英文。语言调整只改显示名称和帮助说明，保留 setting ID、类型、namespace/key、动态源、用户设置与前台文案；按[后台编辑语言验收](references/capture-validation.md#后台编辑语言验收)核对。
+
 - 可编辑性必须按[可编辑入口与实际显示一致性](references/capture-validation.md#可编辑入口与实际显示一致性)验收：编辑器的设置、动态源和 Liquid 显示走同一条可见路径，验证修改及清空真实生效，禁止隐藏的商品字段优先级让输入框失效；商品专属内容仍保存在商品字段中。
 
 

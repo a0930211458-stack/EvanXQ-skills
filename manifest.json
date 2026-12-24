@@ -1,6 +1,6 @@
 {
   "format": "codex-shopify-skills-bundle",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "skills": [
     "shopify-theme-replica",
     "shopify-store-connect"
@@ -26,8 +26,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 5557,
-      "sha256": "e1ca1c12d503cfb7afd57247ad886bb887bf851db4afb5b9aed5ea28312b659f"
+      "bytes": 5799,
+      "sha256": "ba334bee7ec1241e523e2a4ed0ef55555d6c0e08a2d69ee31a4354e366999c7e"
     },
     {
       "file": "shopify-store-connect/agents/openai.yaml",
@@ -66,8 +66,8 @@
     },
     {
       "file": "shopify-theme-replica/references/capture-validation.md",
-      "bytes": 45715,
-      "sha256": "8b259d722d36aa38aa9d841be578a41feb7d78f9d49eb8f7fddca145f2dce1a6"
+      "bytes": 46957,
+      "sha256": "a7f3ab7a278fb32dc2b2c18dacbd95e9278234e4a8fedbde9c6cc86055ab0215"
     },
     {
       "file": "shopify-theme-replica/references/execution-delivery.md",
@@ -116,8 +116,8 @@
     },
     {
       "file": "shopify-theme-replica/SKILL.md",
-      "bytes": 13560,
-      "sha256": "6af5ac83a86777d4d42555cb2ba0511984a57b25f594422e41410736a04a5af2"
+      "bytes": 14096,
+      "sha256": "edd27b6480dd8d90c2fa4388236c871ffdb081f9e298ffe5cda842d135b7e297"
     },
     {
       "file": "安装与测试说明.md",
