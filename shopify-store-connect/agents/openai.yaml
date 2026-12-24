@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify 店铺自动连接"
+  short_description: "自动准备连接环境，用应用凭证验证店铺身份、权限和可执行任务"
+  default_prompt: "使用 $shopify-store-connect，根据我提供的店铺域名和凭证文件自动准备环境，连接并验证 Shopify 店铺。"

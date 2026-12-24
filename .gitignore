@@ -1,0 +1,24 @@
+# Local credentials and runtime artifacts
+.env
+.env.*
+!.env.example
+*credentials*
+*secrets*
+*.pem
+*.key
+shopify.txt
+shopify2.txt
+connection.json
+*token*.json
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+work/
+outputs/
+reports/
+backups/
+*.zip

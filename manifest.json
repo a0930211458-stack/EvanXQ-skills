@@ -1,0 +1,113 @@
+{
+  "format": "codex-shopify-skills-bundle",
+  "version": "1.1.3",
+  "skills": [
+    "shopify-theme-replica",
+    "shopify-store-connect"
+  ],
+  "containsCredentials": false,
+  "containsStoreData": false,
+  "defaultCapture": "Node HTTP and source analysis",
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 101,
+      "sha256": "b982bdc83ff87f39b9a816b7e6c8bb31c2de01066fda33b02d2f9990a0203db6"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 263,
+      "sha256": "ca4cfa7da6da5c73375172115b21fe6973a679e66d16a1b66dbb95220ddf5151"
+    },
+    {
+      "file": "install.ps1",
+      "bytes": 1475,
+      "sha256": "adcc2b58311c1fee3d039177ae864d40d657eb2ebd926828ec5db4b65ade87c3"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5070,
+      "sha256": "22356fb59832d2cbb9891eae8869ed4e289ccd1aff7a833ea4b97a4b9fcdeaf5"
+    },
+    {
+      "file": "shopify-store-connect/agents/openai.yaml",
+      "bytes": 319,
+      "sha256": "26ad917b0d5155111ce4e40f5fc1e4236a82ae10d8dbef1f0f0c295e4a805544"
+    },
+    {
+      "file": "shopify-store-connect/references/connection.md",
+      "bytes": 4667,
+      "sha256": "141030037924def1297073abf0fe90c02832cc8df28ac7ed0a05ebbed4ba48eb"
+    },
+    {
+      "file": "shopify-store-connect/references/permissions.md",
+      "bytes": 6332,
+      "sha256": "09d88db8d9a99e0541f4715746a581577054678433851ea433c51f42d981122e"
+    },
+    {
+      "file": "shopify-store-connect/scripts/bootstrap.ps1",
+      "bytes": 7252,
+      "sha256": "adac3543f7f66f2a29ace0adf8c726948b6cbfedc3a7d253194a1fd227ddda89"
+    },
+    {
+      "file": "shopify-store-connect/scripts/connect.mjs",
+      "bytes": 14670,
+      "sha256": "6cb291b2c632218ea2500adf57b487c7b25d0da721ccf8e61dd887bc078dc55a"
+    },
+    {
+      "file": "shopify-store-connect/scripts/download-runtime.py",
+      "bytes": 1731,
+      "sha256": "c895670edcaace832d682b8b56745b8b8874da5f01158e53c6c4268a5509c59b"
+    },
+    {
+      "file": "shopify-store-connect/SKILL.md",
+      "bytes": 4932,
+      "sha256": "08fd67e9c1945017c31942af54aac1f48d11f7167d508be79ec7d4d15bbc8b36"
+    },
+    {
+      "file": "shopify-theme-replica/references/capture-validation.md",
+      "bytes": 45331,
+      "sha256": "a09ea8a30f14af57d4b0d0636dce1bb1301301b5d31e5edf034c4d557318cfb7"
+    },
+    {
+      "file": "shopify-theme-replica/references/execution-delivery.md",
+      "bytes": 10553,
+      "sha256": "8b9be8c9c1bfe9381b98d6d79f8656e6b1b06a1f28b804fb11f43b9853f28df7"
+    },
+    {
+      "file": "shopify-theme-replica/references/portable-environment.md",
+      "bytes": 2961,
+      "sha256": "2ff45c503410e2b006304a848eaaad7d567423ed6aac1fa5fcba910cc7b55d23"
+    },
+    {
+      "file": "shopify-theme-replica/references/run-checks.md",
+      "bytes": 10769,
+      "sha256": "a86544e7f4e39eab52452b6c88741748681d69f570d3396342281bd5622c6e3a"
+    },
+    {
+      "file": "shopify-theme-replica/references/store-connection.md",
+      "bytes": 3070,
+      "sha256": "39fa88839d07856fe46985f567295a4a09976a799a78111387f51f6962bf4a24"
+    },
+    {
+      "file": "shopify-theme-replica/scripts/check-run.mjs",
+      "bytes": 7723,
+      "sha256": "8de85e3c55910598ee68260d8452d35ddf3208d43a868930fc69b60f5320d7b8"
+    },
+    {
+      "file": "shopify-theme-replica/scripts/theme-files.mjs",
+      "bytes": 5422,
+      "sha256": "d08d7e8a24dbd85fd9965a2fa67af28b9d75603eafa6d63af981087b701dc160"
+    },
+    {
+      "file": "shopify-theme-replica/SKILL.md",
+      "bytes": 13099,
+      "sha256": "982efb03518f59ed2a684e9fbe1f02c9a5575abff1c6cc57b4899e37fb16d638"
+    },
+    {
+      "file": "安装与测试说明.md",
+      "bytes": 3332,
+      "sha256": "6a3a6f84020c6430d61b9acc1507bd303e9a79985d1d8b91e31922e93399ce91"
+    }
+  ]
+}
