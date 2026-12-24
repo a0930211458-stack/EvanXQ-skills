@@ -1,6 +1,7 @@
 import { readFile, writeFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import {validateMedia} from './check-media.mjs';
 
 // Local report consistency only. Does not contact Shopify or certify screenshots.
 const phases = {
@@ -12,7 +13,8 @@ const optional = new Set(['interaction', 'binding', 'channel']);
 const pending = () => ({ status: 'pending', evidence: [], reason: '' });
 export function initialReport() {
   return {
-    version: 1, kind: 'product', mode: 'apply', authorization: '',
+    version: 2, kind: 'product', mode: 'apply', authorization: '',
+    mediaContract: 'media-contract.json',
     expected: { shop: '', themeId: '', role: '', productId: '', templateSuffix: '' },
     observed: {},
     checks: Object.fromEntries(Object.values(phases).flat().map(key => [key, pending()])),
@@ -29,7 +31,11 @@ export async function validateReport(report, baseDir, stage = 'delivery') {
   const index = Object.keys(phases).indexOf(stage);
   const deployed = index === 2;
   const add = message => issues.push(message);
-  if (report.version !== 1) add('Unsupported report version');
+  if (![1,2].includes(report.version)) add('Unsupported report version');
+  if(report.version===2){
+    try{if(typeof report.mediaContract!=='string'||path.isAbsolute(report.mediaContract))throw Error();const mediaPath=path.resolve(baseDir,report.mediaContract);if(path.relative(baseDir,mediaPath).startsWith('..'))throw Error();const media=JSON.parse(await readFile(mediaPath,'utf8'));issues.push(...await validateMedia(media,path.dirname(mediaPath),stage));}
+    catch{add('mediaContract: missing or invalid contract file');}
+  }
   if (!['product', 'theme'].includes(report.kind)) add('kind must be product or theme');
   if (!['preview', 'apply', 'publish'].includes(report.mode)) add('mode must be preview, apply or publish');
   if (!report.authorization?.trim()) add('authorization: record the current user instruction');

@@ -5,6 +5,8 @@ description: Rebuild a reference storefront homepage or product page as editable
 
 # Shopify 页面复刻
 
+媒体包含视频或动态效果时读取[动态媒体合同与运行验收](references/media-contract.md)，逐槽位核对“源效果 → 文件/字段 → 模板绑定 → 实际元素 → 时间变化”。使用新版运行记录及 `scripts/check-media.mjs`；视频 READY、schema 或播放脚本存在不能代替模板连接和真实播放。初始 HTML 没有 video 时，需按页面实际情况检查动态加载结果，不推断为静态图。
+
 按用户指定范围复刻首页或商品详情，先确认目标店铺真实身份和实际权限。连接使用配套 `shopify-store-connect` 的可执行入口，按[店铺连接入口](references/store-connection.md)定位和调用，不依赖历史聊天或某次任务的 session 脚本。不得把连接成功当成主题写入能力已验证。连接凭证只保留进程内，不进入本 Skill 或产物。
 
 采集和验收时读取 [结构与交互验收](references/capture-validation.md)。它记录了真实测试暴露的漏采和固定购买栏缺陷，复刻前后都需要核对。
